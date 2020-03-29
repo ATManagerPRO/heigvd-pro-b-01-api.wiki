@@ -1,2 +1,6 @@
 # Intervals
 - the field `intervalValue` can either be 0, 1, 2 or 3 meaning respectively day, week, month or year.
+
+# Deletion
+- If a user deletes a list folder, its content (the todo lists) won't be deleted
+- In order to keep track of the user's activity, the deletion of a todo list won't delete the todo elements. They will only be invisible to the user.
