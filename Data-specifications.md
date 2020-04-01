@@ -1,5 +1,5 @@
 # Database model
-![database](https://drive.google.com/open?id=1kQhDlQ4Yk5OolK7vJc_8pv48dY-dv2Co)
+![database](https://drive.switch.ch/index.php/s/QNeYl5IX7NiYLto)
 
 # Integrity contraints
 - A task can only be assigned to a user if the list is shared with other users
