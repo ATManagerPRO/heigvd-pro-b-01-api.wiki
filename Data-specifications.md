@@ -1,3 +1,6 @@
+# Database model
+![database](https://drive.google.com/open?id=1kQhDlQ4Yk5OolK7vJc_8pv48dY-dv2Co)
+
 # Integrity contraints
 - A task can only be assigned to a user if the list is shared with other users
 - A task can only be assigned to a user who has been invited to the todo list
