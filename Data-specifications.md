@@ -1,5 +1,5 @@
 # Database model
-![database](https://raw.githubusercontent.com/ATManagerPRO/heigvd-pro-b-01-api/develop/database/MLD.png)
+![database](https://github.com/ATManagerPRO/heigvd-pro-b-01-api/blob/master/database/MR.png)
 
 # Integrity contraints
 - A task can only be assigned to a user if the list is shared with other users
